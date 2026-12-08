@@ -1,0 +1,167 @@
+[
+    {
+        "Threshold": 0.15,
+        "Accuracy": 0.6461,
+        "Precision": 0.4229,
+        "Recall": 0.9091,
+        "F1 Score": 0.5772,
+        "TP": 340,
+        "FP": 464,
+        "TN": 569,
+        "FN": 34
+    },
+    {
+        "Threshold": 0.2,
+        "Accuracy": 0.6915,
+        "Precision": 0.4577,
+        "Recall": 0.869,
+        "F1 Score": 0.5996,
+        "TP": 325,
+        "FP": 385,
+        "TN": 648,
+        "FN": 49
+    },
+    {
+        "Threshold": 0.25,
+        "Accuracy": 0.72,
+        "Precision": 0.4841,
+        "Recall": 0.8155,
+        "F1 Score": 0.6076,
+        "TP": 305,
+        "FP": 325,
+        "TN": 708,
+        "FN": 69
+    },
+    {
+        "Threshold": 0.3,
+        "Accuracy": 0.7427,
+        "Precision": 0.5108,
+        "Recall": 0.7594,
+        "F1 Score": 0.6108,
+        "TP": 284,
+        "FP": 272,
+        "TN": 761,
+        "FN": 90
+    },
+    {
+        "Threshold": 0.35,
+        "Accuracy": 0.7655,
+        "Precision": 0.5445,
+        "Recall": 0.7193,
+        "F1 Score": 0.6198,
+        "TP": 269,
+        "FP": 225,
+        "TN": 808,
+        "FN": 105
+    },
+    {
+        "Threshold": 0.4,
+        "Accuracy": 0.7839,
+        "Precision": 0.5792,
+        "Recall": 0.6845,
+        "F1 Score": 0.6275,
+        "TP": 256,
+        "FP": 186,
+        "TN": 847,
+        "FN": 118
+    },
+    {
+        "Threshold": 0.45,
+        "Accuracy": 0.7925,
+        "Precision": 0.6046,
+        "Recall": 0.6337,
+        "F1 Score": 0.6188,
+        "TP": 237,
+        "FP": 155,
+        "TN": 878,
+        "FN": 137
+    },
+    {
+        "Threshold": 0.5,
+        "Accuracy": 0.8038,
+        "Precision": 0.6485,
+        "Recall": 0.5722,
+        "F1 Score": 0.608,
+        "TP": 214,
+        "FP": 116,
+        "TN": 917,
+        "FN": 160
+    },
+    {
+        "Threshold": 0.55,
+        "Accuracy": 0.7996,
+        "Precision": 0.6691,
+        "Recall": 0.4866,
+        "F1 Score": 0.5635,
+        "TP": 182,
+        "FP": 90,
+        "TN": 943,
+        "FN": 192
+    },
+    {
+        "Threshold": 0.6,
+        "Accuracy": 0.7882,
+        "Precision": 0.6792,
+        "Recall": 0.385,
+        "F1 Score": 0.4915,
+        "TP": 144,
+        "FP": 68,
+        "TN": 965,
+        "FN": 230
+    },
+    {
+        "Threshold": 0.65,
+        "Accuracy": 0.7768,
+        "Precision": 0.6948,
+        "Recall": 0.2861,
+        "F1 Score": 0.4053,
+        "TP": 107,
+        "FP": 47,
+        "TN": 986,
+        "FN": 267
+    },
+    {
+        "Threshold": 0.7,
+        "Accuracy": 0.7647,
+        "Precision": 0.759,
+        "Recall": 0.1684,
+        "F1 Score": 0.2757,
+        "TP": 63,
+        "FP": 20,
+        "TN": 1013,
+        "FN": 311
+    },
+    {
+        "Threshold": 0.75,
+        "Accuracy": 0.7477,
+        "Precision": 0.7879,
+        "Recall": 0.0695,
+        "F1 Score": 0.1278,
+        "TP": 26,
+        "FP": 7,
+        "TN": 1026,
+        "FN": 348
+    },
+    {
+        "Threshold": 0.8,
+        "Accuracy": 0.7385,
+        "Precision": 0.875,
+        "Recall": 0.0187,
+        "F1 Score": 0.0366,
+        "TP": 7,
+        "FP": 1,
+        "TN": 1032,
+        "FN": 367
+    },
+    {
+        "Threshold": 0.85,
+        "Accuracy": 0.7342,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1 Score": 0.0,
+        "TP": 0,
+        "FP": 0,
+        "TN": 1033,
+        "FN": 374
+    }
+]
