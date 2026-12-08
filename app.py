@@ -27,7 +27,21 @@ DATA_PATH = Path("data/cleaned_telco_churn.csv")
 
 @st.cache_resource
 def load_model():
-    return joblib.load(MODEL_PATH) if MODEL_PATH.exists() else None
+    if MODEL_PATH.exists():
+        try:
+            return joblib.load(MODEL_PATH)
+        except Exception:
+            pass
+    # Auto-train on first boot if the serialized model is missing or incompatible
+    try:
+        import train_model
+
+        train_model.main()
+        if MODEL_PATH.exists():
+            return joblib.load(MODEL_PATH)
+    except Exception:
+        return None
+    return None
 
 
 @st.cache_data
